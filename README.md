@@ -1,8 +1,8 @@
 # AI Coworker One-Liner Sprint
 
-![Bounty](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604.svg)
-![Rank](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/tongsang199712-cyber/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604-entry/rank.svg)
-![Reward](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/tongsang199712-cyber/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604-entry/reward.svg)
+[![make.fun · u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604.svg)](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604)
+[![rank](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/tongsang199712-cyber/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604)
+[![reward](https://make.fun/badge/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604/tongsang199712-cyber/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604)
 
 A single-line entry for the AI Coworker One-Liner Sprint on make.fun.
 
