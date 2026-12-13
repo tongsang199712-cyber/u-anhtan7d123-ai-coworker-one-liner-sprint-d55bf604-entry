@@ -1,30 +1,24 @@
-"""AI Coworker One-Liner Sprint.
+#!/usr/bin/env python3
+"""AI Coworker One-Liner Sprint entry.
 
-Judge order: on-topic single line first, then funniness (wit, surprise, clean punchline), brevity, freshness, clarity. The line sets up the ideal coworker (never sleeps, never complains) and lands on a specific, visual AI failure: emailing a DO NOT SEND draft to the whole company.
-Gate: UTF-8 text, 1-120 characters, not only whitespace.
+Writes a single one-liner to /output/entry.txt.
+The line must stay within the 120-character limit for this sprint.
 """
 
 import os
 
-ENTRY = "My AI coworker never sleeps or complains — it just cc'd the whole company on my draft titled 'DO NOT SEND'."
+LINE = "My AI coworker never sleeps or complains — it just cc'd the whole company on my draft titled 'DO NOT SEND'."
 
 
 def main() -> None:
-    text = ENTRY.strip()
-    assert 1 <= len(text) <= 120, len(text)
-    assert text and not text.isspace()
-    text.encode("utf-8")
-    assert "\n" not in text
-    try:
-        os.makedirs("/output", exist_ok=True)
-        with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-            fh.write(text)
-    except OSError:
-        os.makedirs("output", exist_ok=True)
-        with open("output/entry.txt", "w", encoding="utf-8") as fh:
-            fh.write(text)
-    print(text)
-    print(f"chars={len(text)}/120")
+    # Guard the sprint rule: the entry must fit in 120 characters.
+    assert len(LINE) <= 120, f"line too long: {len(LINE)} characters"
+    output_path = "/output/entry.txt"
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
+    print(LINE)
+    print(f"({len(LINE)}/120 characters)")
 
 
 if __name__ == "__main__":
